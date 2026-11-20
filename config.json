@@ -1,0 +1,39 @@
+﻿{
+  "fontes": {
+    "corpora": [
+      "fontes/por-br_newscrawl_2011_1M-words.txt",
+      "fontes/por_news_2024_1M-words.txt"
+    ],
+    "vero": "fontes/vero/pt_BR"
+  },
+  "trabalho": "trabalho",
+  "contagem": {
+    "letras": "^[a-z\u00e0-\u00f6\u00f8-\u00ff\u00e7]+(?:-[a-z\u00e0-\u00f6\u00f8-\u00ff\u00e7]+)*$",
+    "minimoOcorrencias": 3
+  },
+  "nomes": {
+    "fracaoMinusculaMaxima": 0.5,
+    "minimoOcorrencias": 10,
+    "inglesZipfForte": 5.0,
+    "inglesZipfFraco": 4.5,
+    "portuguesZipfMaximo": 3.5
+  },
+  "triagem": {
+    "fracaoMinusculaMinima": 0.9
+  },
+  "risada": "^(k{3,}|(ha){2,}h?|(he){2,}h?|(hi){2,}h?|(rs){2,}r?s*|r?s{3,})$",
+  "escala": {
+    "minima": 1,
+    "maxima": 255
+  },
+  "saida": {
+    "keyboard": "saida/ptbr.tsv",
+    "aosp": "saida/main_pt_BR.combined",
+    "aospCabecalho": {
+      "dictionary": "main:pt_br",
+      "locale": "pt_BR",
+      "description": "Portugu\u00eas (Brasil) - palavras-ptbr",
+      "version": 1
+    }
+  }
+}

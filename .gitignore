@@ -1,0 +1,6 @@
+﻿# textos originais (Leipzig) e VERO: cada um baixa da fonte, conforme o README
+fontes/
+# arquivos intermediarios gerados pelos scripts
+trabalho/
+__pycache__/
+.venv/

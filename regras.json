@@ -1,0 +1,18 @@
+﻿{
+  "grafiaAntiga": {
+    "trocas": [["\u00fc","u"],["\u00e9i","ei"],["\u00f3i","oi"],["\u00f4o","oo"],["\u00eae","ee"],["\u00e9e","ee"]],
+    "ligacoesHifen": ["de","da","do","das","dos","a","e","com","em"],
+    "dobraAposHifen": ["s","r"],
+    "prefixos": ["micro","auto","anti","contra","semi","infra","extra","mini","mega","super","sobre","ultra","multi","neo"],
+    "diferencial": {"p\u00f3lo":"polo","p\u00ealo":"pelo","p\u00e1ra":"para","p\u00eara":"pera","p\u00e9lo":"pelo"}
+  },
+  "portugal": {
+    "trocas": [["\u00f3","\u00f4"],["\u00e9","\u00ea"],["ct","t"],["c\u00e7","\u00e7"],["pt","t"],["p\u00e7","\u00e7"],["ction","\u00e7\u00e3o"]],
+    "insereP": [["\u00e7","p\u00e7"],["t","pt"]],
+    "especiais": {"connosco":"conosco"},
+    "sufixos": [["i\u00f5es","inh\u00f5es"]]
+  },
+  "nomes": {
+    "trocasAntigas": [["\u00fc","u"],["\u00e9i","ei"],["\u00f3i","oi"],["\u00f4o","oo"],["\u00eae","ee"],["\u00f3","\u00f4"],["\u00e9","\u00ea"]]
+  }
+}
