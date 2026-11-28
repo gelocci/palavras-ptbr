@@ -8,7 +8,7 @@
   },
   "trabalho": "trabalho",
   "contagem": {
-    "letras": "^[a-z\u00e0-\u00f6\u00f8-\u00ff\u00e7]+(?:-[a-z\u00e0-\u00f6\u00f8-\u00ff\u00e7]+)*$",
+    "letras": "^[a-zà-öø-ÿç]+(?:-[a-zà-öø-ÿç]+)*$",
     "minimoOcorrencias": 3
   },
   "nomes": {
@@ -22,6 +22,16 @@
     "fracaoMinusculaMinima": 0.9
   },
   "risada": "^(k{3,}|(ha){2,}h?|(he){2,}h?|(hi){2,}h?|(rs){2,}r?s*|r?s{3,})$",
+  "pares": {
+    "corpora": [
+      { "palavras": "fontes/por-br_newscrawl_2011_1M-words.txt", "pares": "fontes/por-br_newscrawl_2011_1M-co_n.txt" },
+      { "palavras": "fontes/por_news_2024_1M-words.txt", "pares": "fontes/por_news_2024_1M-co_n.txt" }
+    ],
+    "minimoOcorrencias": 5,
+    "porPalavra": 5,
+    "letrasSozinhas": ["a", "e", "o", "é", "à"],
+    "probabilidadeMaxima": 0.5
+  },
   "escala": {
     "minima": 1,
     "maxima": 255
@@ -29,10 +39,11 @@
   "saida": {
     "keyboard": "saida/ptbr.tsv",
     "aosp": "saida/main_pt_BR.combined",
+    "pares": "saida/pares.tsv",
     "aospCabecalho": {
       "dictionary": "main:pt_br",
       "locale": "pt_BR",
-      "description": "Portugu\u00eas (Brasil) - palavras-ptbr",
+      "description": "Português (Brasil) - palavras-ptbr",
       "version": 1
     }
   }
